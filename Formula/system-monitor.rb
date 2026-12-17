@@ -1,25 +1,25 @@
 class SystemMonitor < Formula
   desc "Lightweight cross-platform system monitoring tool with desktop notifications"
   homepage "https://github.com/miky-rola/system-monitor"
-  version "0.4.3"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/miky-rola/system-monitor/releases/download/v0.4.3/system-monitor-macos-aarch64.tar.gz"
-      sha256 "f59bfd4226f7df9c5d9cd3016bf74f16291ecb42be407b659d7bbd89802e2c74"
+      url "https://github.com/miky-rola/system-monitor/releases/download/v0.5.0/system-monitor-macos-aarch64.tar.gz"
+      sha256 "e252d0d3bb633cd64485bb4eff7972fac3069d036129bc5b93874cdf28640b23"
     end
 
     on_intel do
-      url "https://github.com/miky-rola/system-monitor/releases/download/v0.4.3/system-monitor-macos-x86_64.tar.gz"
-      sha256 "2299829355a97c4df48500f46b7f3d7ae033f6d13fa3da11bd4f13cb230e68b5"
+      url "https://github.com/miky-rola/system-monitor/releases/download/v0.5.0/system-monitor-macos-x86_64.tar.gz"
+      sha256 "889c3125a22abda4fe0183a086b4f0af01b4abac38b2f632b89b4afefd0e2d79"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/miky-rola/system-monitor/releases/download/v0.4.3/system-monitor-linux-x86_64.tar.gz"
-      sha256 "dda7b1ccb1d91afb57002ee5a3b162f2526bc0d335a597145502ae820590a15a"
+      url "https://github.com/miky-rola/system-monitor/releases/download/v0.5.0/system-monitor-linux-x86_64.tar.gz"
+      sha256 "deec83c097bedb76fb5b9fae937d3029c5367343306b233245cb09ad3bb0341b"
     end
   end
 
